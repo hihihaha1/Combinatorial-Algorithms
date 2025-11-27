@@ -52,9 +52,9 @@ def write_output(filename, path, total_weight):
 
 
 def main():
-    n, preds, source, target = read_input('in.txt')
+    n, preds, source, target = read_input('in_ThirdLab.txt')
     path, total_weight = ford_bellman(n, preds, source, target)
-    write_output('out.txt', path, total_weight)
+    write_output('out_ThirdLab.txt', path, total_weight)
 
 
 if __name__ == "__main__":

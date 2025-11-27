@@ -51,7 +51,7 @@ def DFS(current_column, current_row, target_column, target_row,
     return None
 
 
-with open('in.txt', 'r') as input_file:
+with open('in_SecondLab.txt', 'r') as input_file:
     knight_position = input_file.readline().strip()
     pawn_position = input_file.readline().strip()
 
@@ -64,6 +64,6 @@ path = [knight_position]
 result_path = DFS(knight_col, knight_row, destination_col, destination_row,
                               pawn_col, pawn_row, visited, path)
 
-with open('out.txt', 'w') as output_file:
+with open('out_SecondLab.txt', 'w') as output_file:
     for position in result_path:
         output_file.write(position + '\n')

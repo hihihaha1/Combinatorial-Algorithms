@@ -13,7 +13,7 @@ def BFS(start, visited_vertex, graph, component):
                 component.append(neighbor_vertex)
                 queue.append(neighbor_vertex)
 
-with open('in.txt', 'r') as f:
+with open('in_FirstLab.txt', 'r') as f:
     count_vertex = int(f.readline().strip())
     graph = []
     for i in range(count_vertex + 1):
@@ -37,7 +37,7 @@ for vertex in range(1, count_vertex + 1):
         BFS(vertex, visited_vertex, graph, component)
         components.append(sorted(component))
 
-with open('out.txt', 'w') as f:
+with open('out_FirstLab.txt', 'w') as f:
     f.write(f"{len(components)}\n")
     for component in components:
         f.write(" ".join(map(str, component)) + "\n")
